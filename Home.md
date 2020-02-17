@@ -1,0 +1,2 @@
+# Sosamba
+Sosamba is an OOP-based framework for the [Eris](https://github.com/abalabahaha/eris) library. Sosamba doesn't hold your hands while developing - you have to develop most of features yourself. However, it provides basic command and event listeners, along with being able to use Sosamba just like a regular Eris client without any features.
