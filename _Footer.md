@@ -1,1 +1,1 @@
-Need any help? Check out the [documentation](https://tt-bot-dev.github.io/sosamba) or join our [Discord server](https://discord.gg/pGN5dMq)
+Need any help? Check out the [documentation](https://tt-bot-dev.github.io/sosamba) or join our [Discord server](https://discord.gg/pGN5dMq)!
